@@ -1,0 +1,24 @@
+.contenedor {
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 20px;
+}
+
+.tarjeta {
+  border: 1px solid #ab2929;
+  border-radius: 10px;
+  width: 220px;
+  padding: 15px;
+  margin: 15px;
+  display: inline-block;
+  background-color: #8f0909;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+}
+
+.tarjeta h2 {
+  color: #333;
+}
+
+.tarjeta p {
+  margin: 5px 0;
+}
